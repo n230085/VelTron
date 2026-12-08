@@ -1,0 +1,9 @@
+.nav_bar{
+    display: flex;
+    justify-content: space-around;
+    height:max-content;
+    background-color: rgba(19, 16, 48, 0.856);
+    padding : 0 40px;
+    
+
+}
