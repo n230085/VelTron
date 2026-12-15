@@ -50,11 +50,11 @@ body{
     height:420px;
     width:220px;
     border-radius: 20px;
-    background-color: rgba(17, 16, 26, 0.856);
+    background-color: rgb(209, 208, 208);
     margin-left: 20px;
     margin-bottom: 70px;
     padding-inline: 20px;
-    color:white;
+    color:black;
 }
 .card:hover::before{
     -webkit-border-radius: 50% 50% 100% 0% / 99% 100% 0% 1%;
@@ -87,18 +87,21 @@ body{
 }
 p{
  font-size: 20px;     
+ font-weight:bold;
 }
 del{
     font-size: small;
+    color:rgb(77, 76, 76);
 }
 span{
     font-size: 20px;
-    background-color: rgb(187, 3, 12);
+    background-color: rgb(248, 3, 15);
     padding: 5.5px;
     margin-left: 10px;
     border-radius: 20px;
     border-color: black;
     border-width: 20px;
+    color:white;
 }
 .cart-btn{
     padding : 10px;
